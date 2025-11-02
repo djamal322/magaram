@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Туры с Магарамом - Путешествия по Дагестану</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        .header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
+            background-size: cover;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        /* Contact Form */
+        .contact-form {
+            background: white;
+            padding: 40px;
+            margin: 40px auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 600px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        
+        .submit-btn {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            width: 100%;
+        }
+        
+        .phone {
+            font-size: 24px;
+            color: #e74c3c;
+            font-weight: bold;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h1 class="logo">Туры с Магарамом</h1>
+            <p>Открой удивительный Дагестан с опытным гидом</p>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="contact-form">
+            <h2>🚗 Забронируйте тур</h2>
+            <p>Сулакский каньон, Гуниб, Дербент и другие локации</p>
+            
+            <form action="https://formspree.io/f/mvgvlrne" method="POST">
+                <div class="form-group">
+                    <input type="text" name="name" class="form-control" placeholder="Ваше имя" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="tel" name="phone" class="form-control" placeholder="Ваш телефон" required>
+                </div>
+                
+                <div class="form-group">
+                    <select name="tour" class="form-control" required>
+                        <option value="">Выберите тур</option>
+                        <option value="Сулакский каньон">Сулакский каньон - от 10 000 руб.</option>
+                        <option value="Гуниб">Крепость Гуниб - от 12 000 руб.</option>
+                        <option value="Дербент">Древний Дербент - от 15 000 руб.</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="submit-btn">Отправить заявку</button>
+            </form>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <p>Или звоните прямо сейчас:</p>
+                <a href="tel:89674089698" class="phone">8-967-408-96-98</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
